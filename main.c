@@ -1,7 +1,3 @@
-// Compiler: gcc
-// Output: main.out
-// Flags: -pthread
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <assert.h>
